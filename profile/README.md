@@ -1,19 +1,4 @@
 <!-- GitHub 组织主页读取本文件（.github/profile/README.md）。 -->
-<div align="center">
-
-<img src="assets/wordmark.svg" alt="KuroBridge" width="380">
-
-**Minecraft 服务器 ↔ 社交平台群服互通**
-
-<p>
-  <a href="https://www.npmjs.com/package/@kuro-bridge/protocol"><img src="https://img.shields.io/npm/v/@kuro-bridge/protocol?label=protocol&style=flat" alt="@kuro-bridge/protocol"></a>&emsp;
-  <a href="https://www.npmjs.com/package/koishi-plugin-kurobridge"><img src="https://img.shields.io/npm/v/koishi-plugin-kurobridge?label=koishi&style=flat" alt="koishi-plugin-kurobridge"></a>&emsp;
-  <img src="https://img.shields.io/badge/license-MIT-6E7781?style=flat" alt="MIT License">
-</p>
-
-</div>
-
----
 
 **KuroBridge** 是一套协议驱动、前后端解耦的 Minecraft 群服互通生态：MC 服务端作为 WebSocket 服务端被动监听，聊天对端作为客户端主动连入，两侧仅通过统一协议 `kurobridge-ws` 通信。
 
