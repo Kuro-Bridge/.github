@@ -4,25 +4,10 @@
 
 ## 仓库导航
 
-| 仓库 | 定位 | 说明 |
-| :--- | :--- | :--- |
-| **[Protocol](https://github.com/Kuro-Bridge/Protocol)** | 协议契约 | `kurobridge-ws` 唯一事实来源：Zod Schema、接入规格书与金样本（`@kuro-bridge/protocol`） |
-| **[Omni](https://github.com/Kuro-Bridge/Omni)** | 全量跨平台服务端 | TS 核心 + JE / BE 多平台薄壳，支持外接对端或内置聊天端 |
-| **[PureJE](https://github.com/Kuro-Bridge/PureJE)** | 纯 Java 服务端 | 零外部运行时，覆盖 JE 插件端（Bukkit / Paper / Folia / BungeeCord / Velocity）与模组端（Fabric / NeoForge） |
-| **[PureBE](https://github.com/Kuro-Bridge/PureBE)** | 纯基岩版服务端 | 基岩版原生服务端实现（C++ / TypeScript，规划中） |
-| **[Adapter-Koishi](https://github.com/Kuro-Bridge/Adapter-Koishi)** | 官方聊天对端 | Koishi v4 插件 `koishi-plugin-kurobridge`（WS 客户端），接入 QQ / Telegram / Discord 等平台 |
-
-## 快速入口
-
-- **部署与使用**：按服务端形态进入 [Omni](https://github.com/Kuro-Bridge/Omni)、[PureJE](https://github.com/Kuro-Bridge/PureJE) 或 [PureBE](https://github.com/Kuro-Bridge/PureBE)，外接聊天平台配合 [Adapter-Koishi](https://github.com/Kuro-Bridge/Adapter-Koishi) 使用。
-- **开发自定义对端**：从 [Protocol 文档](https://github.com/Kuro-Bridge/Protocol/blob/main/docs/README.md) 开始。
-- **参与贡献**：各仓库的架构说明与开发门禁见对应仓库的 `README.md` 与 `AGENTS.md`。
-
----
-
-<details>
-<summary>English</summary>
-
-**KuroBridge** is an open-source, protocol-driven bridge between Minecraft servers and chat platforms. All components communicate over `kurobridge-ws` ([Protocol](https://github.com/Kuro-Bridge/Protocol)): server implementations ([Omni](https://github.com/Kuro-Bridge/Omni), [PureJE](https://github.com/Kuro-Bridge/PureJE), [PureBE](https://github.com/Kuro-Bridge/PureBE)) act as passive WebSocket servers, while chat peers such as [Adapter-Koishi](https://github.com/Kuro-Bridge/Adapter-Koishi) connect as clients. All repositories are MIT-licensed.
-
-</details>
+| 仓库 | 说明 |
+| :--- | :--- |
+| **[Protocol](https://github.com/Kuro-Bridge/Protocol)** | **协议契约** · `kurobridge-ws` 唯一事实来源：Zod Schema、接入规格书与金样本（`@kuro-bridge/protocol`） |
+| **[Omni](https://github.com/Kuro-Bridge/Omni)** | **全量跨平台服务端** · TS 核心 + JE / BE 多平台薄壳，支持外接对端或内置聊天端 |
+| **[PureJE](https://github.com/Kuro-Bridge/PureJE)** | **纯 Java 服务端** · 零外部运行时，覆盖 JE 插件端（Bukkit / Paper / Folia / BungeeCord / Velocity）与模组端（Fabric / NeoForge） |
+| **[PureBE](https://github.com/Kuro-Bridge/PureBE)** | **纯基岩版服务端** · 基岩版原生服务端实现（C++ / TypeScript，规划中） |
+| **[Adapter&#8209;Koishi](https://github.com/Kuro-Bridge/Adapter-Koishi)** | **官方聊天对端** · Koishi v4 插件 `koishi-plugin-kurobridge`（WS 客户端），接入 QQ / Telegram / Discord 等平台 |
